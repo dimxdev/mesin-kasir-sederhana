@@ -15,6 +15,16 @@ Ini adalah program **mesin kasir sederhana** berbasis C yang dirancang untuk dig
 
 ---
 
+## Tampilan
+
+<p align="center">
+  <img src="docs/screenshots/mesin-kasir-1.webp" width="100%" alt="Mesin Kasir Sederhana" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/mesin-kasir-2.webp" width="49%" alt="Mesin Kasir Sederhana" />
+  <img src="docs/screenshots/mesin-kasir-3.webp" width="49%" alt="Mesin Kasir Sederhana" />
+</p>
+
 ## 🧑‍🎓 Tentang Proyek Ini
 **Program ini merupakan tugas besar semester 1 (2023)**  
 untuk mata kuliah **Algoritma dan Pemrograman**.
